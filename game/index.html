@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERVEIL — Survival of the Last Lantern-Keeper</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #0B1026; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: monospace; }
+  #wrap { text-align: center; }
+  canvas { display: block; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; background: #0B1026; }
+  #hint { color: #F4E9CD; font-size: 13px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">WASD gerak &nbsp;•&nbsp; Klik: gather / serang &nbsp;•&nbsp; E: interact &nbsp;•&nbsp; Spasi: Light Burst &nbsp;•&nbsp; 1-4: craft &nbsp;•&nbsp; M: suara &nbsp;•&nbsp; P: pause</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
